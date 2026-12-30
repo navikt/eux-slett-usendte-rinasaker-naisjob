@@ -14,25 +14,6 @@
     <artifactId>eux-slett-usendte-rinasaker-naisjob</artifactId>
     <version>1.0-SNAPSHOT</version>
 
-    <properties>
-        <log4j2.version>2.26.1</log4j2.version>
-    </properties>
-
-    <dependencyManagement>
-        <dependencies>
-            <!-- CVE-2026-49844 (log4j-api 2.25.4 -> 2.26.1). log4j-bom pinner hele
-                 log4j-familien konsistent (bl.a. log4j-api og log4j-to-slf4j), slik at
-                 log4j-to-slf4j ikke blir hengende paa 2.25.4. -->
-            <dependency>
-                <groupId>org.apache.logging.log4j</groupId>
-                <artifactId>log4j-bom</artifactId>
-                <version>${log4j2.version}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
-        </dependencies>
-    </dependencyManagement>
-
     <scm>
         <connection>scm:git:https://github.com/navikt/eux-slett-usendte-rinasaker-naisjob.git</connection>
         <developerConnection>scm:git:https://github.com/navikt/eux-slett-usendte-rinasaker-naisjob.git</developerConnection>
